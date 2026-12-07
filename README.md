@@ -6,7 +6,7 @@ We release a fine-tuned RoBERTa model for classifying L1 and L2 English texts, d
 **Hugging Face Model:** [LLMMHL2/roberta-l1-l2-classifier](https://huggingface.co/LLMMHL2/roberta-l1-l2-classifier)
 
 **Model Architecture:** RoBERTa-base, fine-tuned for text classification.
-**Dataset and Reproducibility:** Detailed information about the datasets, data preprocessing, experimental configurations, and reproducibility instructions is provided in the (./reproducibility.md).
+**Dataset and Reproducibility:** Detailed information about the datasets, data preprocessing, experimental configurations, and reproducibility instructions is provided in the (./DATASET_REPRODUCIBILITY.md).
 
 The model is based on `FacebookAI/roberta-base` and fine-tuned for text classification.
 
